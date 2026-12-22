@@ -54,7 +54,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px;box-shadow:none}
 <div id="bar"></div>
 <nav id="nav" aria-label="Principal"><a class="mini" href="#inicio"><img src="img/logo.png" alt="Goreti Imperial, psicóloga" height="40"></a>
 <button id="menu" aria-expanded="false" aria-controls="links">Menú</button>
-<ul id="links"><li><a href="#acompano">Te acompaño</a></li><li><a href="#sobre-mi">Sobre mí</a></li><li><a href="#enfoque">Enfoque</a></li><li><a href="#formacion">Formación</a></li><li><a href="#testimonios">Testimonios</a></li><li><a href="#preguntas">Preguntas</a></li><li><a href="#blog">Blog</a></li><li><a href="#recursos">Recursos gratuitos</a></li><li><a href="#contacto">Contacto</a></li><li><a class="btn" href="https://cal.com/psi.goretimperial/terapia-online-individual" target="_blank" rel="noopener">Agenda</a></li></ul></nav>
+<ul id="links"><li><a href="#acompano">Te acompaño</a></li><li><a href="#sobre-mi">Sobre mí</a></li><li><a href="#enfoque">Enfoque</a></li><li><a href="#formacion">Formación</a></li><li><a href="#testimonios">Testimonios</a></li><li><a href="#preguntas">Preguntas</a></li><li><a href="#blog">Blog</a></li><li><a href="#recursos">Recursos gratuitos</a></li><li><a href="#contacto">Contacto</a></li><li><a class="btn" href="#agenda">Agenda</a></li></ul></nav>
 
 <style>
 .hero{background:var(--hero);padding-top:28px;overflow:hidden}
@@ -72,7 +72,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px;box-shadow:none}
 .portrait{position:relative;aspect-ratio:1000/1693;max-height:640px;justify-self:center;width:100%;max-width:400px}
 .portrait .orb{position:absolute;inset:4% -14% 0 -14%;border-radius:50%;background:radial-gradient(circle at 50% 42%,color-mix(in srgb,var(--sage) 45%,transparent),color-mix(in srgb,var(--accent) 18%,transparent) 45%,transparent 68%);animation:breathe 9s ease-in-out infinite;z-index:-1}
 @keyframes breathe{0%,100%{scale:.85;opacity:.6}45%{scale:1.06;opacity:1}}
-.portrait .photo{position:absolute;inset:0;background:var(--img,none) center bottom/contain no-repeat;-webkit-mask:linear-gradient(#000 78%,transparent 99%),linear-gradient(90deg,transparent 0,#000 9%,#000 91%,transparent 100%);-webkit-mask-composite:source-in;mask:linear-gradient(#000 78%,transparent 99%),linear-gradient(90deg,transparent 0,#000 9%,#000 91%,transparent 100%);mask-composite:intersect;filter:drop-shadow(0 24px 30px #65432a22)}
+.portrait .photo{position:absolute;inset:0;background:var(--img,none) center bottom/contain no-repeat;-webkit-mask:linear-gradient(#000 78%,transparent 99%),linear-gradient(90deg,transparent 0,#000 9%,#000 91%,transparent 100%);-webkit-mask-composite:source-in;mask:linear-gradient(#000 78%,transparent 99%),linear-gradient(90deg,transparent 0,#000 9%,#000 91%,transparent 100%);mask-composite:intersect}
 .trust{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:center;margin-top:48px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
 .trust span::before{content:"✓";color:var(--sage);margin-right:8px;font-weight:700}
 @media(max-width:820px){.hgrid{grid-template-columns:1fr}.portrait{max-width:260px;margin-inline:auto;order:-1}}
@@ -81,10 +81,10 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px;box-shadow:none}
 <div class="wrap">
 <div class="logo rv"><img src="img/logo.png" alt="Goreti Imperial, psicóloga" width="481" height="247"></div>
 <div class="hgrid">
-<div><a class="pill" href="https://cal.com/psi.goretimperial/terapia-online-individual" target="_blank" rel="noopener"><i></i>SESIONES DISPONIBLES ESTA SEMANA</a>
+<div><a class="pill" href="#agenda"><i></i>SESIONES DISPONIBLES ESTA SEMANA</a>
 <h1 id="h1">Sanar no siempre toma <em>años.</em> A veces empieza con la <em>conversación correcta.</em></h1>
 <div class="later"><p class="lead">Te acompaño a transformar lo que hoy pesa con terapia breve sistémica e hipnosis clínica. Un enfoque profundo, estratégico y humano para cambios reales.</p>
-<div class="ctas"><a class="btn" href="https://cal.com/psi.goretimperial/terapia-online-individual" target="_blank" rel="noopener">Agenda tu primera sesión →</a><a class="btn ghost" href="#enfoque">Enfoque terapéutico</a></div></div></div>
+<div class="ctas"><a class="btn" href="#agenda">Agenda tu primera sesión →</a><a class="btn ghost" href="#enfoque">Enfoque terapéutico</a></div></div></div>
 <div class="portrait rv"><span class="orb"></span><div class="photo" role="img" aria-label="Goreti Imperial sonriendo" data-img="img/goreti-portada-v2.webp"></div></div>
 </div>
 <div class="trust rv"><span>Atención confidencial</span><span>Sesiones online seguras</span><span>Enfoque basado en evidencia</span></div>
@@ -104,7 +104,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px;box-shadow:none}
 <h2 class="rv">Tu historia merece un espacio <em>de claridad y contención</em></h2>
 <p class="rv" style="max-width:56ch;margin-top:14px">Trabajemos en equipo para descifrar las dinámicas actuales y construir nuevas pautas que transformen tu presente.</p>
 <div class="two"><div class="tlist" id="tlist"></div>
-<div class="side rv"><div class="photo par" role="img" aria-label="Sillón junto a una ventana con luz suave" data-img="img/sillon.jpg"></div><a class="btn" href="https://cal.com/psi.goretimperial/terapia-online-individual" target="_blank" rel="noopener">Agenda tu sesión →</a></div></div>
+<div class="side rv"><div class="photo par" role="img" aria-label="Sillón junto a una ventana con luz suave" data-img="img/sillon.jpg"></div><a class="btn" href="#agenda">Agenda tu sesión →</a></div></div>
 </div></section>
 
 <style>
@@ -132,7 +132,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px;box-shadow:none}
 <p>Creo en procesos con dirección y objetivos claros. La terapia no debería volverse una dependencia, sino un puente a tu crecimiento y desarrollo personal.</p>
 <p>Tu historia merece ser escuchada. Y tu presente merece dejar de doler. En consulta identificamos patrones que hoy te están agotando, bloqueando o repitiéndose, para romper ciclos, mejorar tus vínculos y retomar el control con herramientas prácticas. Buscamos soluciones reales, a tu ritmo.</p></div>
 <div class="tags"><span>Terapia Breve Sistémica</span><span>Hipnosis Ericksoniana</span><span>Modalidad online</span><span>Orientada a soluciones</span></div>
-<a class="btn" href="https://cal.com/psi.goretimperial/terapia-online-individual" target="_blank" rel="noopener">Agenda tu sesión →</a></div>
+<a class="btn" href="#agenda">Agenda tu sesión →</a></div>
 </div>
 <div class="pillars rv"><div><h3>Precisión Clínica</h3><p>Análisis y escucha estratégica para descifrar las dinámicas que sostienen el problema.</p></div><div><h3>Profundidad Humana</h3><p>Un espacio para comprender tu realidad con respeto absoluto a tu individualidad.</p></div><div><h3>Cambio aplicable</h3><p>Estrategia clínica orientada a generar movimientos reales en tu vida diaria.</p></div><div><h3>Discreción absoluta</h3><p>Un espacio seguro donde tu privacidad, tu historia y tu ritmo son respetados con total rigurosidad.</p></div></div>
 <div class="online rv"><div class="photo par" role="img" aria-label="Escritorio con laptop, taza y libreta" data-img="img/terapia-online.jpg"></div>
@@ -172,7 +172,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px;box-shadow:none}
 <div class="wcard rv"><h3>Orientada a objetivos concretos</h3><p>Cada proceso establece metas terapéuticas claras desde las primeras sesiones. Un camino con dirección definida.</p></div>
 <div class="wcard rv"><h3>Eficiente, no superficial</h3><p>Breve no significa superficial; implica optimización. Un abordaje focalizado que respeta la profundidad de tu historia.</p></div>
 <div class="wcard rv"><h3>Recursos propios, no dependencia</h3><p>El objetivo es darte herramientas estratégicas. La meta final es devolverte la autonomía y la agencia sobre tu propia vida.</p></div></div>
-<div class="rv" style="display:grid;gap:20px;justify-items:end"><div class="photo par" style="width:100%" role="img" aria-label="Persona escribiendo junto a una tableta y una taza" data-img="img/escritura.jpg"></div><a class="btn" href="https://cal.com/psi.goretimperial/terapia-online-individual" target="_blank" rel="noopener">Agenda tu sesión →</a></div></div>
+<div class="rv" style="display:grid;gap:20px;justify-items:end"><div class="photo par" style="width:100%" role="img" aria-label="Persona escribiendo junto a una tableta y una taza" data-img="img/escritura.jpg"></div><a class="btn" href="#agenda">Agenda tu sesión →</a></div></div>
 </div></section>
 
 <style>
@@ -223,7 +223,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px;box-shadow:none}
 @media(max-width:820px){.faqw{grid-template-columns:1fr}.faqw .intro{position:static}}
 </style>
 <section class="band" id="preguntas" style="background:var(--blush2)"><div class="wrap faqw">
-<div class="intro rv"><p class="eyebrow">PREGUNTAS FRECUENTES</p><h2>Dudas comunes que merecen <em>respuestas claras.</em></h2><p style="margin:14px 0 24px">Estas dudas aparecen más de lo que imaginas y podrían cambiar cómo ves la terapia.</p><a class="btn" href="https://cal.com/psi.goretimperial/terapia-online-individual" target="_blank" rel="noopener">Agenda tu sesión →</a></div>
+<div class="intro rv"><p class="eyebrow">PREGUNTAS FRECUENTES</p><h2>Dudas comunes que merecen <em>respuestas claras.</em></h2><p style="margin:14px 0 24px">Estas dudas aparecen más de lo que imaginas y podrían cambiar cómo ves la terapia.</p><a class="btn" href="#agenda">Agenda tu sesión →</a></div>
 <div id="faq" class="rv"></div>
 </div></section>
 
@@ -242,7 +242,7 @@ input,textarea{font:16px Montserrat,sans-serif;padding:12px 14px;border-radius:1
 </style>
 <section class="band first"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;width:100%">
 <div class="rv"><p class="eyebrow">PRIMER PASO</p><h2>El primer movimiento es el que <em>cambia la dinámica.</em></h2><p style="margin:12px 0 0">Dar el primer paso es elegir una dirección diferente para tu historia.</p></div>
-<a class="btn rv" href="https://cal.com/psi.goretimperial/terapia-online-individual" target="_blank" rel="noopener">Agenda tu sesión →</a></div></section>
+<a class="btn rv" href="#agenda">Agenda tu sesión →</a></div></section>
 <section class="band" id="contacto"><div class="wrap">
 <p class="eyebrow rv">CONTACTO</p><h2 class="rv">¿Quieres <em>dar el siguiente paso?</em></h2>
 <div class="cgrid"><div class="rv"><p>Si tienes alguna duda antes de iniciar, escríbeme. Validemos en conjunto si este enfoque responde a lo que buscas hoy.</p>
@@ -279,7 +279,7 @@ input,textarea{font:16px Montserrat,sans-serif;padding:12px 14px;border-radius:1
 <div class="fs rv"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><span class="k">PASO 02</span><h3>Confirmación y herramientas iniciales</h3><p>Recibes un correo con tu enlace de conexión, un formulario inicial y un acuerdo de confidencialidad estricta.</p></div>
 <div class="fs rv"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h.01M12 11h.01M15 11h.01"/></svg></div><span class="k">PASO 03</span><h3>Construimos el espacio</h3><p>En el primer encuentro te escucho, definimos en conjunto hacia dónde caminar y empezamos a trazar herramientas reales para tu día a día.</p></div>
 </div>
-<div class="prep rv"><div><p class="eyebrow" style="margin-bottom:10px">TU PRIMERA SESIÓN</p><h3>Prepárate en <em>5 minutos</em></h3><p style="margin:12px 0 22px">Marca cada punto cuando lo tengas listo. Así llegas con calma y aprovechas mejor el tiempo.</p><a class="btn" href="https://cal.com/psi.goretimperial/terapia-online-individual" target="_blank" rel="noopener">Agenda tu sesión aquí →</a></div>
+<div class="prep rv"><div><p class="eyebrow" style="margin-bottom:10px">TU PRIMERA SESIÓN</p><h3>Prepárate en <em>5 minutos</em></h3><p style="margin:12px 0 22px">Marca cada punto cuando lo tengas listo. Así llegas con calma y aprovechas mejor el tiempo.</p><a class="btn" href="#agenda">Agenda tu sesión aquí →</a></div>
 <ul id="prep"><li>Un lugar privado y tranquilo donde puedas hablar con libertad.</li><li>Audífonos, para mayor privacidad.</li><li>Conexión estable y la batería cargada.</li><li>Conéctate unos minutos antes para probar audio y cámara.</li><li>Si quieres, anota qué te gustaría trabajar o cambiar.</li></ul></div>
 </div></section>
 
@@ -291,6 +291,39 @@ input,textarea{font:16px Montserrat,sans-serif;padding:12px 14px;border-radius:1
 .card h3{font-size:23px;line-height:1.22;font-weight:700}.card .more{margin-top:auto;font-weight:600;color:var(--brown);text-decoration:underline}
 @media(max-width:900px){.cards{grid-template-columns:1fr}}
 </style>
+<section class="band" id="agenda"><div class="wrap">
+<p class="eyebrow rv">DISPONIBILIDAD EN TIEMPO REAL</p><h2 class="rv">Elige tu <em>momento.</em></h2>
+<p class="rv" style="max-width:60ch;margin-top:12px">Elige el día y el horario que mejor te acomoden. Los horarios aparecen en tu zona horaria y puedes cambiarla dentro del calendario.</p>
+<div class="calbox rv"><div id="cal-inline" aria-label="Calendario para agendar tu sesión"><div class="calload"><span></span>Cargando calendario…</div></div></div>
+<p class="calalt">¿No ves el calendario? <a href="https://cal.com/psi.goretimperial/terapia-online-individual" target="_blank" rel="noopener">Ábrelo en una pestaña nueva →</a></p>
+</div></section>
+<style>
+.calbox{margin-top:36px;background:light-dark(#fff,#2B211B);border-radius:28px;padding:clamp(8px,1.5vw,18px);box-shadow:0 20px 50px #65432a1f;min-height:560px;overflow:hidden}
+#cal-inline{width:100%;min-height:540px;overflow:auto}
+.calload{display:flex;align-items:center;justify-content:center;gap:12px;min-height:520px;color:var(--soft);font-size:15px}
+.calload span{width:18px;height:18px;border-radius:50%;border:2px solid var(--line);border-top-color:var(--accent);animation:spin 1s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+.calfail{flex-direction:column;text-align:center;gap:18px}.calfail p{margin:0}
+.calalt{margin-top:16px;font-size:14px;color:var(--soft)}.calalt a{color:var(--brown);font-weight:600}
+@media(max-width:700px){.calbox{border-radius:20px;padding:4px}}
+</style>
+<script>
+(function(){
+ var box=document.getElementById('cal-inline'),done=false;
+ function load(){ if(done)return; done=true;
+  (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+  Cal("init","terapia",{origin:"https://app.cal.com"});
+  Cal.ns.terapia("inline",{elementOrSelector:"#cal-inline",calLink:"psi.goretimperial/terapia-online-individual",config:{layout:"month_view"}});
+  Cal.ns.terapia("ui",{cssVarsPerTheme:{light:{"cal-brand":"#85AF9A"},dark:{"cal-brand":"#9FC3AE"}},hideEventTypeDetails:false,layout:"month_view"});
+ }
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting})){load();io.disconnect();}},{rootMargin:'800px'});io.observe(box);}else load();
+function fallback(){ if(box.querySelector('iframe'))return;
+  box.innerHTML='<div class="calload calfail"><p>El calendario no pudo mostrarse en esta vista.</p><a class="btn" href="https://cal.com/psi.goretimperial/terapia-online-individual" target="_blank" rel="noopener">Ver horarios disponibles →</a></div>';}
+ var _l=load;load=function(){var first=!done;_l();if(first)setTimeout(fallback,9000);};
+ if(location.hash==='#agenda')load();
+ document.addEventListener('click',function(e){var a=e.target.closest('a[href="#agenda"]');if(a)load();});
+})();
+</script>
 <section class="band" id="blog"><div class="wrap">
 <p class="eyebrow rv">BLOG</p><h2 class="rv">Recursos y <em>reflexiones</em></h2><p class="rv" style="margin-top:10px">Temas de salud mental escritos con rigor y sin jerga clínica. Para entenderte mejor.</p>
 <div class="cards" id="cards"></div></div></section>
@@ -322,7 +355,7 @@ footer .soc{display:flex;gap:16px;align-items:center}footer .soc{position:relati
 footer .waves{pointer-events:none;position:absolute;right:-40px;bottom:-40px;width:260px;opacity:.5}
 </style>
 <footer><div class="grid"><div><div class="g"><img src="img/logo.png" alt="" style="height:70px;width:auto;filter:brightness(0) invert(1);opacity:.9"></div><p>Psicóloga Clínica · Terapia Breve Sistémica · Hipnosis Clínica<br>Cédula profesional 12310831</p></div>
-<div class="soc"><a href="https://instagram.com/psi.goretimperial" target="_blank" rel="noopener">Instagram</a><a href="https://cal.com/psi.goretimperial/terapia-online-individual" target="_blank" rel="noopener">Agenda</a></div></div>
+<div class="soc"><a href="https://instagram.com/psi.goretimperial" target="_blank" rel="noopener">Instagram</a><a href="#agenda">Agenda</a></div></div>
 <p class="tag">Un camino estratégico y humano hacia tu bienestar.</p><p style="max-width:1180px;margin:0 auto">© 2026 Goreti · Todos los derechos reservados</p>
 <svg class="waves" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><path d="M0 150c40-30 80 30 120 0s60-30 80-10"/><path d="M0 130c40-30 80 30 120 0s60-30 80-10"/><path d="M0 110c40-30 80 30 120 0s60-30 80-10"/><path d="M0 90c40-30 80 30 120 0s60-30 80-10"/><path d="M0 170c40-30 80 30 120 0s60-30 80-10"/></g></svg></footer>
 
@@ -334,7 +367,7 @@ footer .waves{pointer-events:none;position:absolute;right:-40px;bottom:-40px;wid
 #reader h1{font-size:clamp(34px,5.2vw,54px);line-height:1.1;font-weight:700;margin:6px 0 24px}#reader h3{font-size:24px;margin:32px 0 10px}
 #reader p,#reader li{font-size:17.5px;line-height:1.75}#reader .fine{font-size:14px;color:var(--soft);font-style:italic}#reader .refs{font-size:14px;color:var(--soft)}#reader .refs a{color:var(--brown);overflow-wrap:anywhere}
 </style>
-<div id="reader" role="dialog" aria-modal="true" aria-label="Artículo" aria-hidden="true"><div class="top"><button id="rclose">← Volver al blog</button><a class="btn" style="min-height:40px;padding:0 16px;font-size:14px;box-shadow:none" href="https://cal.com/psi.goretimperial/terapia-online-individual" target="_blank" rel="noopener">Agenda</a></div><article id="rbody"></article></div>
+<div id="reader" role="dialog" aria-modal="true" aria-label="Artículo" aria-hidden="true"><div class="top"><button id="rclose">← Volver al blog</button><a class="btn" style="min-height:40px;padding:0 16px;font-size:14px;box-shadow:none" href="#agenda">Agenda</a></div><article id="rbody"></article></div>
 
 <script>
 {
