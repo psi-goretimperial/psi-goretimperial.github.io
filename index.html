@@ -294,13 +294,13 @@ input,textarea{font:16px Montserrat,sans-serif;padding:12px 14px;border-radius:1
 <section class="band" id="agenda"><div class="wrap">
 <p class="eyebrow rv">DISPONIBILIDAD EN TIEMPO REAL</p><h2 class="rv">Elige tu <em>momento.</em></h2>
 <p class="rv" style="max-width:60ch;margin-top:12px">Elige el día y el horario que mejor te acomoden. Los horarios aparecen en tu zona horaria y puedes cambiarla dentro del calendario.</p>
-<div class="calbox rv"><div id="cal-inline" aria-label="Calendario para agendar tu sesión"><div class="calload"><span></span>Cargando calendario…</div></div></div>
+<div class="calbox rv"><div class="calload" id="calload"><span></span>Cargando calendario…</div><div id="cal-inline" aria-label="Calendario para agendar tu sesión"></div></div>
 <p class="calalt">¿No ves el calendario? <a href="https://cal.com/psi.goretimperial/terapia-online-individual" target="_blank" rel="noopener">Ábrelo en una pestaña nueva →</a></p>
 </div></section>
 <style>
 .calbox{margin-top:36px;background:light-dark(#fff,#2B211B);border-radius:28px;padding:clamp(8px,1.5vw,18px);box-shadow:0 20px 50px #65432a1f;min-height:560px;overflow:hidden}
-#cal-inline{width:100%;min-height:540px;overflow:auto}
-.calload{display:flex;align-items:center;justify-content:center;gap:12px;min-height:520px;color:var(--soft);font-size:15px}
+#cal-inline{width:100%;min-height:200px;overflow:auto}
+.calload{display:flex;align-items:center;justify-content:center;gap:12px;min-height:320px;color:var(--soft);font-size:15px}
 .calload span{width:18px;height:18px;border-radius:50%;border:2px solid var(--line);border-top-color:var(--accent);animation:spin 1s linear infinite}
 @keyframes spin{to{rotate:360deg}}
 .calfail{flex-direction:column;text-align:center;gap:18px}.calfail p{margin:0}
@@ -309,19 +309,25 @@ input,textarea{font:16px Montserrat,sans-serif;padding:12px 14px;border-radius:1
 </style>
 <script>
 (function(){
- var box=document.getElementById('cal-inline'),done=false;
+ var box=document.getElementById('cal-inline'),ld=document.getElementById('calload'),done=false,ready=false;
+ var LINK='psi.goretimperial/terapia-online-individual';
+ function shown(){ready=true;if(ld)ld.remove();}
+ function iframeFallback(){ if(ready)return; shown();
+  box.innerHTML='<iframe src="https://cal.com/'+LINK+'?embed=true&layout=month_view" title="Calendario para agendar tu sesión" style="width:100%;height:760px;border:0;border-radius:20px" loading="lazy"></iframe>';}
  function load(){ if(done)return; done=true;
+  try{
   (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
   Cal("init","terapia",{origin:"https://app.cal.com"});
-  Cal.ns.terapia("inline",{elementOrSelector:"#cal-inline",calLink:"psi.goretimperial/terapia-online-individual",config:{layout:"month_view"}});
+  Cal.ns.terapia("inline",{elementOrSelector:"#cal-inline",calLink:LINK,config:{layout:"month_view"}});
   Cal.ns.terapia("ui",{cssVarsPerTheme:{light:{"cal-brand":"#85AF9A"},dark:{"cal-brand":"#9FC3AE"}},hideEventTypeDetails:false,layout:"month_view"});
+  Cal.ns.terapia("on",{action:"linkReady",callback:shown});
+  Cal.ns.terapia("on",{action:"linkFailed",callback:iframeFallback});
+  }catch(e){iframeFallback();}
+  setTimeout(function(){ if(!ready){ if(box.querySelector('iframe')||box.querySelector('cal-inline'))shown(); else iframeFallback(); } },12000);
  }
  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting})){load();io.disconnect();}},{rootMargin:'800px'});io.observe(box);}else load();
-function fallback(){ if(box.querySelector('iframe'))return;
-  box.innerHTML='<div class="calload calfail"><p>El calendario no pudo mostrarse en esta vista.</p><a class="btn" href="https://cal.com/psi.goretimperial/terapia-online-individual" target="_blank" rel="noopener">Ver horarios disponibles →</a></div>';}
- var _l=load;load=function(){var first=!done;_l();if(first)setTimeout(fallback,9000);};
  if(location.hash==='#agenda')load();
- document.addEventListener('click',function(e){var a=e.target.closest('a[href="#agenda"]');if(a)load();});
+ document.addEventListener('click',function(e){if(e.target.closest('a[href="#agenda"]'))load();});
 })();
 </script>
 <section class="band" id="blog"><div class="wrap">
